@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BRIDGE - Intelligence Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>BRIDGE</h1>
+    <p><strong>Bot for Researching Intelligence and Developing Guidance for Employment</strong></p>
+    <div id="intro">
+      <p>This quiz will ask you 70 shuffled questions. Click below to begin.</p>
+      <button id="startBtn">Start Quiz</button>
+    </div>
+    <div id="quiz" class="hidden">
+      <h2 id="questionText"></h2>
+      <div id="options"></div>
+    </div>
+    <div id="result" class="hidden">
+      <h2>Quiz Complete!</h2>
+      <pre id="scoreSummary"></pre>
+      <div id="careerGuidance"></div>
+      <button onclick="location.reload()">Retake Quiz</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
